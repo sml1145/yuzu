@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# 本机 SDK 路径配置
+local.properties
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# 敏感内容数据（种子图 base64，非源码）
+seed_images.json
+
+# 系统文件
+.DS_Store

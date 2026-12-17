@@ -1,0 +1,13 @@
+<resources>
+    <color name="primary">#7B5BD6</color>
+    <color name="primary_dark">#14142A</color>
+    <color name="accent">#D8A7FF</color>
+    <color name="bg_dark">#14142A</color>
+    <color name="bg_card">#1E1E38</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_dim">#9B9BC0</color>
+    <color name="heart_red">#FF4D6D</color>
+    <color name="gold">#F5C56B</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+</resources>
